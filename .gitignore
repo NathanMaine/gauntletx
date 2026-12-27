@@ -10,3 +10,25 @@ docs/STATUS.md
 docs/plan.md
 docs/team-report-*.md
 local.sh
+
+# Added by repo audit
+.env.*
+!.env.example
+!.env.*.example
+!.env.sample
+!.env.template
+*.pem
+*.key
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+*.log
+.claude/settings.local.json
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+*.egg-info/
+/build/
+/dist/
