@@ -26,6 +26,25 @@
 > that turns out to be the part that makes an agent keep going instead of
 > stopping at "pretty good for AI."
 
+<!-- current-status:start -->
+## Current status
+
+Last update applied: 2026-12-27.
+
+**Changed in this update**
+
+- Updated `.gitignore`.
+
+**Checked**
+
+- On macOS: 91 tests pass.
+- `python gauntletx.py --help` runs without errors.
+
+**Not checked**
+
+- Generation needs a model endpoint. That part was not tested.
+<!-- current-status:end -->
+
 ## What it does
 
 You type a sentence. It writes the prompt.
